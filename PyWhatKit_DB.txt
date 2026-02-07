@@ -1,0 +1,55 @@
+Date: 8/2/2026
+Time: 4:25
+Phone Number: +92300267672608
+Message: Hello, this is an automated message from Python.
+--------------------
+Date: 8/2/2026
+Time: 4:26
+Phone Number: +92300267672608
+Message: Hello, this is an automated message from Python.
+--------------------
+Date: 8/2/2026
+Time: 4:27
+Phone Number: +923267672608
+Message: Hello, this is an automated message from Python.
+--------------------
+Date: 8/2/2026
+Time: 4:28
+Phone Number: +923267672608
+Message: Hello, this is an automated message from Python.
+--------------------
+Date: 8/2/2026
+Time: 4:30
+Phone Number: +923001234567
+Message: Test message from Python
+--------------------
+Date: 8/2/2026
+Time: 4:31
+Phone Number: +923267672608
+Message: Test message from Python
+--------------------
+Date: 8/2/2026
+Time: 4:34
+Phone Number: +923267672608
+Message: Test message from Python
+--------------------
+Date: 8/2/2026
+Time: 4:34
+Phone Number: +923267672608
+Message: Test message from Python
+--------------------
+Date: 8/2/2026
+Time: 4:35
+Phone Number: +923267672608
+Message: it's first successful message
+--------------------
+Date: 8/2/2026
+Time: 4:36
+Phone Number: +923267672608
+Message: Hello, this is an automated message.
+--------------------
+Date: 8/2/2026
+Time: 4:38
+Phone Number: +923267672608
+Message: Hello, this is an automated message.
+--------------------
